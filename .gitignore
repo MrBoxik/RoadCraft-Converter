@@ -3,6 +3,7 @@
 !/.gitignore
 !/README.md
 !/LIMITATIONS.md
+!/LICENSE
 !/requirements.txt
 !/requirements-build.txt
 !/build_app.py
@@ -30,3 +31,4 @@
 !/assets/templates/**/*.xml
 /tools/*
 !/tools/package_release.py
+!/tools/build_collections.py

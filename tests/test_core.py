@@ -11,7 +11,7 @@ from rc_converter.runtime import Runner,Cancelled,default_workspace
 from rc_converter.package import pack,validate,digest
 from rc_converter.pipeline import Pipeline,install_result,remove_installation,delete_build
 from rc_converter.analyze import analyze
-from rc_converter.pct_stream import boundaries,write_pct
+from rc_converter.pct_stream import boundaries,write_pct,verify_entry
 
 PCT=struct.pack('<HI',0xf0,10)+b'TCIP'+struct.pack('<HI',0x107,24)+struct.pack('<II',0,16)+struct.pack('<HI',0xff,46)+b'texture_mip_data'+struct.pack('<HI',0xffff,52)
 
@@ -303,5 +303,15 @@ class PackageTests(unittest.TestCase):
      decoded=zlib.decompressobj(-15).decompress(raw[at+previous_compressed:at+compressed]);self.assertEqual(decoded,PCT[previous_plain:plain]);previous_plain,previous_compressed=plain,compressed
  def test_invalid_pct_rejected(self):
   with self.assertRaises(ValueError):boundaries(b'not a PCT')
+
+ def test_pct_stream_table_after_zip64_offset(self):
+  with tempfile.TemporaryDirectory() as t, patch.object(zipfile,'ZIP64_LIMIT',100):
+   src=Path(t)/'a.pct';src.write_bytes(PCT);out=Path(t)/'collection.pak'
+   with zipfile.ZipFile(out,'w') as z:
+    z.writestr('padding',bytes(120));write_pct(z,src,'a.pct')
+   with zipfile.ZipFile(out) as z:
+    info=z.getinfo('a.pct')
+    self.assertGreater(info.header_offset,zipfile.ZIP64_LIMIT)
+    verify_entry(z,info,z.read(info))
 
 if __name__=='__main__':unittest.main()

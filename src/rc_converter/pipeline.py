@@ -58,6 +58,8 @@ class Pipeline:
   self.state(mode='automatic prototype',stage='recovering source geometry')
   with self.archives.read_batch():
    a=analyze(self.archives,row,self.job,self.log,self.runner.check,self.experimental_tracks or not compile_native);self.state(modId=a['id'],warnings=a['warnings'])
+   if compile_native and a['wheelLayout']=='fixed':
+    raise ValueError('This chassis requires individual wheel physics. SnowRunner replaces these wheels when spawning a driveable truck. Export editable source until a compatible garage wheel adapter is available.')
    self.state(stage='decoding textures');maps=prepare(self.archives,a,self.job,self.log,self.runner.check)
   (self.job/'texture_maps.json').write_text(json.dumps(maps),encoding='utf-8')
   if not Path(self.blender).is_file():raise ValueError('Select Blender or use the bundled Blender installation.')

@@ -113,7 +113,7 @@ class App(tk.Tk):
   for row in self.rows:
    if row.get('wheelLayout') in ('tracked','roller'):continue
    if q not in re.sub('[^a-z0-9]','',row['id'].lower()):continue
-   routes={'map-model':'Static map model','no-chassis':'Needs adapter'}
+   routes={'map-model':'Static map model','no-chassis':'Needs adapter','fixed':'Needs wheel adapter · source export'}
    default='PC export · experimental' if row.get('sourceGame')=='Expeditions' else 'Automatic prototype'
    route='Source unavailable' if row['errors'] else routes.get(row.get('wheelLayout'),default)
    self.tree.insert('', 'end',iid=row['id'],values=(row['id'],row.get('chassisType','?'),route,'Missing / unsupported' if row['errors'] else 'Present'))

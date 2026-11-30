@@ -49,8 +49,18 @@ def write_pct(archive,path,name):
 
 def verify_entry(archive,info,data):
  expected=boundaries(data)
- if len(info.extra)!=4+16*len(expected) or struct.unpack_from('<HH',info.extra)!=(0xf002,16*len(expected)):raise ValueError('Missing/malformed PCT streaming table')
- values=struct.unpack('<'+'Q'*(2*len(expected)),info.extra[4:]);previous_plain=previous_compressed=0
+ # Large collections also have a ZIP64 field for offsets beyond 2 GiB.
+ offset=0;table=None
+ while offset<len(info.extra):
+  if offset+4>len(info.extra):raise ValueError('Truncated ZIP extra field')
+  tag,size=struct.unpack_from('<HH',info.extra,offset);offset+=4
+  if offset+size>len(info.extra):raise ValueError('Truncated ZIP extra field')
+  if tag==0xf002:
+   if table is not None:raise ValueError('Duplicate PCT streaming table')
+   table=info.extra[offset:offset+size]
+  offset+=size
+ if table is None or len(table)!=16*len(expected):raise ValueError('Missing/malformed PCT streaming table')
+ values=struct.unpack('<'+'Q'*(2*len(expected)),table);previous_plain=previous_compressed=0
  with open(archive.filename,'rb') as f:
   f.seek(info.header_offset+26);n,x=struct.unpack('<HH',f.read(4));start=info.header_offset+30+n+x
   for want,plain,compressed in zip(expected,values[::2],values[1::2]):

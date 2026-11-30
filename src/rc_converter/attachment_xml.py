@@ -13,7 +13,9 @@ def configure_attachments(a,truck,mod):
   game.set('CameraPreset',ADDON_CAMERAS[kind])
   for frame,point in a.get('movingWinchSockets',{}).get(kind,[]):sub(game,'WinchSocket',Pos=vec(point),ParentFrame=frame)
   if kind=='cargo':
-   sub(game,'AddonSlots',InitialOffset=vec(spec['slotFirst']),OffsetStep=vec(spec['slotStep']),Quantity=str(spec['slotCount']),ParentFrames=','.join([root_frame]*spec['slotCount']))
+   # A rigid add-on is merged into its truck body. Explicitly attaching cargo
+   # slots to its discarded physical frame fails in the live loader.
+   sub(game,'AddonSlots',InitialOffset=vec(spec['slotFirst']),OffsetStep=vec(spec['slotStep']),Quantity=str(spec['slotCount']))
   elif kind=='dump':
    configure_dump_bed(out,base,spec,a['mass'])
   elif kind=='pump':

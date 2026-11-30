@@ -309,6 +309,7 @@ class AttachmentTests(unittest.TestCase):
    configure_attachments({'id':'test','mass':18000,'attachments':a},E.fromstring('<Truck><GameData/></Truck>'),Path(t))
    cargo=E.parse(Path(t)/'classes/trucks/test_cargo.xml');crane=E.parse(Path(t)/'classes/trucks/test_crane.xml')
    self.assertEqual(cargo.find('PhysicsModel/Body/Constraint').get('Type'),'Rigid');self.assertEqual(crane.find('PhysicsModel/Body/Constraint').get('Type'),'Fixed');self.assertGreater(len(crane.findall('.//Body')),1)
+   self.assertNotIn('ParentFrames',cargo.find('GameData/AddonSlots').attrib)
 
 class LightingTests(unittest.TestCase):
  def test_disconnected_bulbs_are_not_averaged(self):
@@ -410,13 +411,20 @@ class DumpRegressionTests(unittest.TestCase):
   self.assertLess(spec['lift'],45)
 
 class CockpitRegressionTests(unittest.TestCase):
+ def test_different_suspension_on_same_axle_group_requires_individual_wheels(self):
+  b=descriptor();s=b['truckSettings'];s['useSuspensionCollection']=True
+  s['suspensionCollection']={'rigid':{'strength':.2},'soft':{'strength':.05}}
+  for slot in s['wheelSlots']:slot['suspensionCollectionItem']='rigid'
+  s['wheelSlots'][3]['suspensionCollectionItem']='soft'
+  self.assertEqual(wheel_layout(b)['kind'],'fixed')
+
  def test_active_suspension_collection_preserves_rigid_axles_and_trailer_travel(self):
   b=descriptor();s=b['truckSettings'];s['useSuspensionCollection']=True
   s['suspensionSet']={'front':{'strength':1,'height':.8}}
   s['suspensionCollection']={'tractor':{'min':0,'max':0,'height':0,'strength':.25,'damping':1},
     'trailer':{'min':-.22,'max':.5,'height':.1,'strength':.045,'damping':.35}}
   for slot in s['wheelSlots']:slot['suspensionCollectionItem']='tractor' if not slot.get('isRear') else 'trailer'
-  self.assertEqual(wheel_layout(b)['kind'],'fixed')
+  self.assertEqual(wheel_layout(b)['kind'],'front-rear')
   front=wheel_suspension_tuning(b,{'name':'fl','rear':False},True)
   rear=wheel_suspension_tuning(b,{'name':'rl','rear':True},True)
   self.assertEqual(float(front['Height']),0)

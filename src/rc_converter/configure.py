@@ -4,7 +4,7 @@ import numpy as np
 from PIL import Image,ImageDraw
 from .attachment_xml import configure_attachments,configure_anchor_joint,configure_anchor_controls,configure_hydraulics
 from .lighting import recover as recover_lamps,apply as apply_lamps
-from .driving import driver_pose,recover_driver_seat,suspension_tuning,fixed_wheel_setup,native_wheel_torques,water_intake,recover_winch_points
+from .driving import driver_pose,recover_driver_seat,suspension_tuning,wheel_suspension_tuning,fixed_wheel_setup,native_wheel_torques,water_intake,recover_winch_points
 from .paint import prepare_paint
 from .cameras import configure_cockpit,configure_garage,configure_windshield
 from .textures import texture_name
@@ -308,6 +308,12 @@ def configure(a,job,assets,maps,stock=None):
    elif family=='suspensions':
     for variant in tree:
      tuning=suspension_tuning(a['bro'],a['scout'],'raised' in variant.get('Name',''))
+     if a['bro'].get('truckSettings',{}).get('useSuspensionCollection'):
+      for kind in ('front','rear'):
+       axle=next((w for w in a['wheels'] if bool(w['rear'])==(kind=='rear')),a['wheels'][0])
+       tuning[kind]=wheel_suspension_tuning(a['bro'],axle,a['scout'])
+       if 'raised' in variant.get('Name',''):
+        tuning[kind]['Height']=f"{float(tuning[kind]['Height'])+.06:.6f}"
      for susp in variant.findall('Suspension'):
       susp.attrib.update(tuning[susp.get('WheelType','front')])
    if stock_upgrades and family in ('engines','gearboxes','winches'):

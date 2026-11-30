@@ -33,6 +33,6 @@ release = dist / 'RoadCraftConverter'
 if blender:
     shutil.copytree(blender, release / 'tools/blender',
                     ignore=shutil.ignore_patterns('*.pdb', '*.lib', '__pycache__'))
-for name in ('README.md', 'LIMITATIONS.md'):
+for name in ('README.md', 'LIMITATIONS.md', 'LICENSE'):
     shutil.copy2(ROOT / name, release / name)
 print('Portable EXE:', release / 'RoadCraftConverter.exe')

@@ -16,6 +16,16 @@ py -3.13 -m venv .venv
 
 In **Settings**, select your source game and SnowRunner installation. For full RoadCraft builds with the local component, also select Blender 5.0.1 or point the packager to its extracted Windows distribution. [Current limits](LIMITATIONS.md)
 
+## Build vehicle collections
+
+From the project root, run the collection builder with separate folders for the final packages and temporary SSD work.
+
+```powershell
+python tools/build_collections.py --output G:\SnowRunnerCollections --scratch H:\SnowRunnerCollectionWork --roadcraft-workers 3 --expeditions-workers 2
+```
+
+Each source game gets a separate SnowRunner PC ZIP and a live `status.json` with active vehicles, completed packages, and errors. The builder filters the catalog before scheduling. Failed builds stay out of the ZIP and give the collection a `_partial` filename. Repeat the command to retry failures and reuse verified packages. Use `--game Expeditions` or `--game RoadCraft` to run one catalog. The PC ZIPs use the compiled mod format. Gameplay and loader acceptance require an in-game check.
+
 ## Changes in 0.3.13
 
 - Fits RoadCraft garage cameras to the converted truck, wheels, and equipment. Expeditions packages retain their authored garage views.
@@ -79,6 +89,10 @@ In **Settings**, select your source game and SnowRunner installation. For full R
 The 0.3.5 UV packing recovery uses baked texel density to decide whether to rescale texture coordinates. Ambiguous draws retain their source coordinates.
 
 ## Use
+
+Version 0.3.14 corrects suspension-collection classification so compatible RoadCraft trucks use their original wheel geometry through registered SnowRunner wheel and suspension upgrades. Preview-only wheel correctness is insufficient: fixed per-slot layouts that are still replaced by the live truck spawner are excluded from native builds and collection batches. Editable source export remains available for them. Existing packages require repair or rebuilding; changing the converter does not update installed mods.
+
+The MIT licence covers this project's original code. Source game assets, converted meshes, textures, game tools and bundled dependencies retain their respective ownership and licences.
 
 1. Launch the app from source as shown above, or open `release/RoadCraftConverter/RoadCraftConverter.exe` after building the portable app.
 2. Set the source game, SnowRunner and Blender paths in **Settings** if detection misses them. Expeditions imports use the original native caches.

@@ -32,7 +32,16 @@ def wheel_layout(bro):
   signature=(wheel.get('__type'),wheel.get('tpl'),float(entry.get('scale',1)),
              *(physics.get(k) for k in ('radius','width','mass','rimRadius','softForceScale','radiusOffset')))
   groups.setdefault(signature,[]).append(i)
- if len(slots)==3 or settings.get('useSuspensionCollection'):
+ collection=settings.get('suspensionCollection',{})
+ per_axle={}
+ if settings.get('useSuspensionCollection'):
+  for slot in slots:
+   location=bool(slot.get('isRear',False))
+   spec=collection.get(slot.get('suspensionCollectionItem'))
+   if location in per_axle and per_axle[location]!=spec:
+    return {'supported':True,'kind':'fixed','groups':list(groups.values()),'reason':''}
+   per_axle[location]=spec
+ if len(slots)==3:
   return {'supported':True,'kind':'fixed','groups':list(groups.values()),'reason':''}
  if len(groups)==1:return {'supported':True,'kind':'uniform','groups':list(groups.values()),'reason':''}
  if len(groups)==2:

@@ -6,8 +6,8 @@ All new conversions use shared source-driven adapters. Compilation and package v
 |---|---|
 | Discovery | Reads installed PAKs. Missing or conflicting resources stop the affected job and appear in its log. |
 | Textures | Recovers supported UV streams, material tiling and source albedo, normal and shading maps. Density can identify half-scale packing. Ambiguous packing and unsupported material layers can still need work. |
-| Wheels | Original geometry and source scale. Compatible uniform/front-rear sets can have upgrades. Complex layouts and active per-wheel suspension collections use fixed classes without tyre upgrades. |
-| Suspension | Active collections retain each wheel's height, travel, strength and damping, including rigid contacts. Legacy front/rear sets use estimated native tuning. Overall mass and handling remain estimates. |
+| Wheels | Original geometry and source scale. Compatible uniform/front-rear sets can have upgrades, including suspension collections with matching settings within each front/rear group. Complex per-slot layouts are source export only: the live truck spawner substitutes incorrect wheels for fixed classes. Native builds and collection batches exclude these layouts. |
+| Suspension | Compatible collections retain source height, travel, strength and damping for each front/rear group, including rigid contacts. Collections requiring different settings within one group remain source export only. Legacy front/rear sets use estimated native tuning. Overall mass and handling remain estimates. |
 | Tracks and drums | Tracked and drum-driven machines are excluded from the RoadCraft catalogue and builds. |
 | Chassis | Recognized hinges, bogies, steering rods and linked trailers. Linked trailers remain permanently coupled. Supported trailers keep ramp and stabilizer controls. Industrial processing gameplay is unavailable. |
 | Cranes | Recognized boom chains get native IK, controls and stabilizers. Logging rigs can have physical opposed jaws and grabber rotation. Source hydraulic and rocker axes are preserved. Travel, lifting balance, grip and clearance need gameplay checks. |
