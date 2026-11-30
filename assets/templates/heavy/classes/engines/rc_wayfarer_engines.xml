@@ -1,0 +1,22 @@
+<EngineVariants>
+  <Engine CriticalDamageThreshold="0.6" DamageCapacity="300" DamagedConsumptionModifier="1.2" EngineResponsiveness="0.10" FuelConsumption="1.0" Name="rc_wayfarer_engine" Torque="240000" DamagedMinTorqueMultiplier="1.0" DamagedMaxTorqueMultiplier="0.6" MaxDeltaAngVel="0.01" BrakesDelay="0.5">
+    <GameData Price="1500" UnlockByExploration="false" UnlockByRank="1">
+      <UiDesc UiDesc="Wayfarer heavy-duty diesel powertrain." UiIcon30x30="" UiIcon40x40="" UiName="Wayfarer engine" />
+    </GameData>
+  </Engine>
+  <Engine CriticalDamageThreshold="0.6" DamageCapacity="300" DamagedConsumptionModifier="1.2" EngineResponsiveness="0.10" FuelConsumption="1.0" Name="rc_wayfarer_engine_touring" Torque="275000" DamagedMinTorqueMultiplier="1.0" DamagedMaxTorqueMultiplier="0.6" MaxDeltaAngVel="0.01" BrakesDelay="0.5">
+    <GameData Price="6500" UnlockByExploration="false" UnlockByRank="1">
+      <UiDesc UiDesc="Wayfarer heavy-duty diesel powertrain." UiIcon30x30="" UiIcon40x40="" UiName="Wayfarer Touring engine" />
+    </GameData>
+  </Engine>
+  <Engine CriticalDamageThreshold="0.6" DamageCapacity="300" DamagedConsumptionModifier="1.2" EngineResponsiveness="0.10" FuelConsumption="1.0" Name="rc_wayfarer_engine_expedition" Torque="310000" DamagedMinTorqueMultiplier="1.0" DamagedMaxTorqueMultiplier="0.6" MaxDeltaAngVel="0.01" BrakesDelay="0.5">
+    <GameData Price="9200" UnlockByExploration="false" UnlockByRank="1">
+      <UiDesc UiDesc="Wayfarer heavy-duty diesel powertrain." UiIcon30x30="" UiIcon40x40="" UiName="Wayfarer Expedition engine" />
+    </GameData>
+  </Engine>
+  <Engine CriticalDamageThreshold="0.6" DamageCapacity="300" DamagedConsumptionModifier="1.2" EngineResponsiveness="0.12" FuelConsumption="1.0" Name="rc_wayfarer_engine_high_output" Torque="345000" DamagedMinTorqueMultiplier="1.0" DamagedMaxTorqueMultiplier="0.6" MaxDeltaAngVel="0.01" BrakesDelay="0.5">
+    <GameData Price="12500" UnlockByExploration="false" UnlockByRank="1">
+      <UiDesc UiDesc="Wayfarer heavy-duty diesel powertrain." UiIcon30x30="" UiIcon40x40="" UiName="Wayfarer high-output engine" />
+    </GameData>
+  </Engine>
+</EngineVariants>

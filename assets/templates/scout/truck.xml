@@ -1,0 +1,155 @@
+<Truck>
+  <TruckData BackSteerSpeed=".015" DiffLockType="Installed" EngineIconMesh="env/engine_small" EngineStartDelay="1.7" ExhaustStartTime="1.6" FuelCapacity="90" Responsiveness=".22" SteerSpeed=".018" TruckType="SCOUT" TruckImage="rc_minuteman_garage">
+    <WinchUpgradeSocket Default="rc_minuteman_winch" IsUpgradable="true" Type="rc_minuteman_winches" />
+    <Wheels DefaultRim="minuteman_rim" DefaultTire="minuteman_mud" DefaultWheelType="rc_minuteman_wheels">
+      <Wheel Location="front" ParentFrame="BoneChassis_cdt" Pos="(2.040000; 0.434000; 0.955000)" Torque="full" SteeringAngle="30" SteeringCastor="5" />
+      <Wheel Location="front" ParentFrame="BoneChassis_cdt" Pos="(2.040000; 0.434000; 0.954667)" Torque="full" RightSide="true" SteeringAngle="30" SteeringCastor="5" />
+      <Wheel Location="rear" ParentFrame="BoneChassis_cdt" Pos="(-2.033000; 0.434000; 0.930000)" Torque="default" ConnectedToHandbrake="true" />
+      <Wheel Location="rear" ParentFrame="BoneChassis_cdt" Pos="(-2.033000; 0.434000; 0.929710)" Torque="default" RightSide="true" ConnectedToHandbrake="true" />
+    </Wheels>
+    <CompatibleWheels Scale="0.5" Type="rc_minuteman_wheels" />
+    <SuspensionSocket Default="rc_minuteman_suspension" Type="rc_minuteman_suspensions" MaxWheelRadiusWithoutSuspension=".5" />
+    <GearboxSocket Default="rc_minuteman_gearbox" Type="rc_minuteman_gearboxes" />
+    <EngineSocket Default="rc_minuteman_engine" Type="rc_minuteman_engines" />
+    <FuelTank DamageCapacity="160" />
+    <SoundsWheels>
+      <WheelWater Sound="surfaces/surf_water_loop" />
+      <WheelSteer Sound="wheels/wheel_steer" />
+      <WheelSpinning Sound="wheels/wheel_spining_loop" />
+      <WheelMud Sound="surfaces/hit/hit_mud_rnd" />
+      <WheelExtrude Sound="" />
+      <WheelDamaged Sound="wheels/wheel_broken_rotate_loop" />
+      <WheelChains Sound="wheels/wheel_tires_chain_loop" />
+      <WaterHit Sound="trucks/common/truck_hit_water_rnd_set/truck_hit_water_rnd" />
+    </SoundsWheels>
+    <SoundsDamage>
+      <Wheels DamageAmount="(0.1;1.0)" Range="15.0" Sound="" VolumeMinMax="(0.2;1.0)" />
+      <Suspension DamageAmount="(0.1;1.0)" Range="15.0" Sound="" VolumeMinMax="(0.2;1.0)" />
+      <Gearbox DamageAmount="(0.1;1.0)" Range="15.0" Sound="" VolumeMinMax="(0.2;1.0)" />
+      <FuelTank DamageAmount="(0.1;1.0)" Range="15.0" Sound="" VolumeMinMax="(0.2;1.0)" />
+      <Engine DamageAmount="(0.1;1.0)" Range="15.0" Sound="" VolumeMinMax="(0.2;1.0)" />
+      <Critical DamageAmount="(0.1;1.0)" Range="15.0" Sound="trucks/common/truck_damage_crit_rnd_set/truck_damage_crit_rnd" VolumeMinMax="(0.5;1.0)" />
+      <Common DamageAmount="(0.01;1.0)" Range="15.0" Sound="trucks/common/truck_damage_small_hard_rnd_set/truck_damage_small_hard_rnd" VolumeMinMax="(0.2;1.0)" />
+    </SoundsDamage>
+    <Sounds DisableReversePitch="true" EngineHeavyVolume="0.6" MinDist="8.0" Origin="(1; 0.9; 0)" MaxDist="200.0">
+      <Handbrake Sound="trucks/tuz_166/tuz_166_handbrake_on" />
+      <Gear Sound="trucks/tuz_166/tuz_166_gear_shift" />
+      <DiffLock Sound="trucks/tuz_166/tuz_166_diff_lock" />
+      <Reverse Sound="" />
+      <BrakePull Sound="" />
+      <BrakeRelease Sound="trucks/tuz_166/tuz_166_brake_release" />
+      <BrakesSqueal Sound="trucks/tuz_166/tuz_166_brakes_squeal" />
+      <Honk Sound="trucks/tuz_166/tuz_166_honk" />
+      <EngineRev Sound="trucks/tuz_166/tuz_166_rev" />
+      <EngineAccel Sound="trucks/tuz_166/tuz_166_acc" />
+      <EngineStart Sound="trucks/tuz_166/tuz_166_start" />
+      <EngineStop Sound="trucks/tuz_166/tuz_166_stop" />
+      <EngineIdle Sound="trucks/tuz_166/tuz_166_idle" />
+      <EngineIdle_2d Sound="trucks/tuz_166/tuz_166_idle_2d" IsSound2D="true" />
+      <EngineLow Sound="trucks/tuz_166/tuz_166_low" />
+      <EngineLow_2d Sound="trucks/tuz_166/tuz_166_low_2d" IsSound2D="true" />
+      <EngineHigh Sound="trucks/tuz_166/tuz_166_high" />
+      <EngineHigh_2d Sound="trucks/tuz_166/tuz_166_high_2d" IsSound2D="true" />
+      <EngineHeavy Sound="" />
+      <EngineHeavy_2d Sound="" IsSound2D="true" />
+      <HeadLight Sound="trucks/common/truck_headlight_switch" />
+      <HandbrakeOff Sound="trucks/common/truck_handbrake_switch_off" />
+      <AWD Sound="trucks/common/truck_awd_rnd_set/truck_awd_rnd" />
+      <ExhaustShot Sound="trucks/common/truck_exhaust_shot_rnd_set/truck_exhaust_shot_rnd" />
+      <ChassisStress Sound="trucks/common/truck_stress_small_rnd_set/truck_stress_small_rnd" />
+      <AbruptStop Sound="trucks/common/truck_swing_small_rnd_set/truck_swing_small_rnd" />
+      <WaterGurgle Sound="trucks/common/truck_exhaust_water_gurgle_loop" />
+      <WaterDropping Sound="" />
+      <EngineStalling Sound="trucks/common/truck_engine_stalling" />
+      <DamagedEngine Sound="trucks/common/truck_engine_damaged" />
+      <Cockpit IsSound2D="true" Sound="trucks/common/truck_cockpit_loop" />
+    </Sounds>
+    <Steam Origin="(2.935100; 1.085000; 0.000000)" />
+    <Driver AnimationSet="Scout" Pos="(0.567727; 1.078946; 0.483691)" SteeringWheelPos="(0.873727; 1.466946; 0.483691)" ParentFrame="BoneChassis_cdt" />
+    <Camera Center="(0.000000; 1.200000; 0.000000)" RadiusMultiplier="1.0">
+      <Cockpit LimitsHor="(-2.8; 2.4)" LimitsVer="(-0.32; 0.2)" ViewDir="(1; -0.05; 0)" ZoomViewDirOffset="(0; -0.05; 0)" ViewPos="(0.450000; 1.800484; 0.480000)" ZoomViewPosOffset="(0.2; 0; 0)">
+        <Rear HorTransitionEnd="-1.2" HorTransitionStart="-1.1" LimitsVer="(-1.2; 0.2)" RollAngle="-15" ViewDir="(1; -0.05; 0)" ViewPosOffset="(0.2; -0.1; 0.55)" />
+        <Mirror MeshFrame="_hp_cab_interior_mirror_left_draw39" Pos="(1.017281; 1.546154; 1.220615)" ClipDir="(-0.940583; -0.001933; -0.339559)" ReflectionDir="(-0.940583; -0.001933; -0.339559)" Size="(0.249574; 0.292738)" FOVScale="1.4" CurveAngle="15" ClipOffset=".005" />
+        <Mirror MeshFrame="_hp_cab_interior_mirror_right_draw40" Pos="(0.985598; 1.546441; -1.192675)" ClipDir="(-0.877514; -0.000465; 0.479551)" ReflectionDir="(-0.877514; -0.000465; 0.479551)" Size="(0.251194; 0.292187)" FOVScale="1.4" CurveAngle="15" ClipOffset=".005" />
+      </Cockpit>
+    </Camera>
+    <Damage Capacity="450" SensationMin="(-0.9; 1; -0.8)" SensationMax="(1; 2.6; 0.8)">
+      <DamageArea Type="Engine" Min="(0.4; 0.7; -0.7)" Max="(2; 1.6; 0.7)" ParentFrame="BoneChassis_cdt" />
+      <DamageArea Type="FuelTank" Min="(-1.8; 0.5; -0.8)" Max="(-0.5; 1; 0.8)" ParentFrame="BoneChassis_cdt" />
+    </Damage>
+    <SteeringWheel Frame="BoneSteering" />
+    <Axles>
+      <Axle Frame="BoneAxle1" />
+      <Axle Frame="BoneAxle2" />
+    </Axles>
+    <Dashboard>
+      <Gauge Mesh="trucks/arrows/rc_minuteman_arrow_speed" Org="(1.251293; 1.419960; 0.360672)" Dir="(-0.863792; 0.503849; 0.000000)" Damping=".9" InputType="speed" InputRange="(0.000000; 160.000000)" OutputAngles="(-121.196859; 121.196859)" />
+      <Gauge Mesh="trucks/arrows/rc_minuteman_arrow_rpm" Org="(1.251339; 1.419930; 0.598026)" Dir="(-0.863792; 0.503849; 0.000000)" Damping=".9" InputType="rpm" InputRange="(0.000000; 1.000000)" OutputAngles="(-121.205395; 121.205395)" />
+      <Gauge Mesh="trucks/arrows/rc_minuteman_arrow_fuel" Org="(1.294399; 1.492775; 0.458833)" Dir="(-0.863792; 0.503849; 0.000000)" Damping=".9" InputType="fuel" InputRange="(0.000000; 1.000000)" OutputAngles="(-138.247354; -223.247354)" />
+      <Gauge Mesh="trucks/arrows/rc_minuteman_arrow_engine_temp" Org="(1.294399; 1.492775; 0.417973)" Dir="(-0.863792; 0.503849; 0.000000)" Damping=".9" InputType="engineEnabled" InputRange="(0.000000; 1.000000)" OutputAngles="(-138.250152; -173.250152)" />
+    </Dashboard>
+    <Exhaust Origin="(-2.944427; 0.532820; -0.914915)" Dir="(-1.000000; 0.150000; -0.250000)" ParentFrame="BoneChassis_cdt" />
+  </TruckData>
+  <PhysicsModel Mesh="trucks/rc_minuteman_body">
+    <NetSync Legacy="false" />
+    <Body ModelFrame="BoneChassis_cdt" Mass="3000" ImpactType="Truck" NetSync="pv" CenterOfMassOffset="(0.300000; -0.150000; 0.000000)">
+      </Body>
+  </PhysicsModel>
+  <GameData Country="US,RU,CAS,NE,CE,WA,CA" Price="25000" Recallable="true" UnlockByExploration="false" UnlockByRank="1">
+    <UiDesc UiName="Minuteman K350 Rescue" UiDesc="RoadCraft rescue pickup adapted for SnowRunner." UiIcon30x30="scoutVehicleImg30" UiIcon40x40="scoutVehicleImg" UiIcon328x458="rc_minuteman_store" />
+    <AddonSockets>
+      <Socket Names="ScautTrailer" Offset="(-3.496374; 0.714960; 0.000000)" ParentFrame="BoneChassis_cdt" />
+    </AddonSockets>
+    <CustomizationCameras>
+      <CameraPos Name="default" FOV="32" InterestPosition="(5.5; 1.2; 0)" Position="(10; 3; -4)" MaxXRotation="360" MaxYRotation="360" MaxZoom="2" />
+      <CameraPos Name="wheels" FOV="32" InterestPosition="(5.5; 1.2; 0)" Position="(8; 1.5; -4)" MaxXRotation="360" MaxYRotation="360" MaxZoom="2" />
+      <CameraPos Name="rear" FOV="32" InterestPosition="(5.5; 1.2; 0)" Position="(-1; 3; 4)" MaxXRotation="360" MaxYRotation="360" MaxZoom="2" />
+      <CameraPos Name="roof" FOV="32" InterestPosition="(5.5;2.7;0)" Position="(8;6;-4)" MaxXRotation="360" MaxYRotation="360" MaxZoom="2" />
+    </CustomizationCameras>
+    <WinchSocket Pos="(3.000000; 0.700000; -0.650000)" />
+    <WinchSocket Pos="(3.000000; 0.700000; 0.650000)" />
+    <WinchSocket Pos="(-3.000000; 0.700000; -0.650000)" />
+    <WinchSocket Pos="(-3.000000; 0.700000; 0.650000)" />
+    <AddonSockets DefaultAddon="rc_minuteman_diff_lock">
+      <Socket Names="MinutemanDiffLock" />
+    </AddonSockets>
+    <AddonSockets DefaultAddon="rc_minuteman_supplies">
+      <Socket Names="MinutemanBuiltInSupplies" Offset="(0.000000; 0.000000; 0.000000)" ParentFrame="BoneChassis_cdt" />
+    </AddonSockets>
+  </GameData>
+  <ModelAttachments>
+    <HeadLight>
+      <Flare Pos="(2.639262; 1.189585; 0.816462)" Dir="(1.000000; 0.000000; 0.000000)" Color="g(255; 235; 200) x .7" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(2.639262; 0.945800; 0.816462)" Dir="(1.000000; 0.000000; 0.000000)" Color="g(255; 235; 200) x .7" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(2.639262; 1.189585; -0.816462)" Dir="(1.000000; 0.000000; 0.000000)" Color="g(255; 235; 200) x .7" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(2.639262; 0.945800; -0.816462)" Dir="(1.000000; 0.000000; 0.000000)" Color="g(255; 235; 200) x .7" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+    </HeadLight>
+    <StopSignals>
+      <Flare Pos="(-3.054431; 0.927600; 0.861246)" Dir="(-1.000000; 0.000000; 0.000000)" Color="g(255; 0; 0) x .6" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-3.054431; 0.927600; -0.861246)" Dir="(-1.000000; 0.000000; 0.000000)" Color="g(255; 0; 0) x .6" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-0.854708; 1.995354; -0.207908)" Dir="(-1.000000; 0.000000; 0.000000)" Color="g(255; 0; 0) x .6" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-0.854708; 1.995354; -0.069277)" Dir="(-1.000000; 0.000000; 0.000000)" Color="g(255; 0; 0) x .6" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-0.854708; 1.995354; 0.069277)" Dir="(-1.000000; 0.000000; 0.000000)" Color="g(255; 0; 0) x .6" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-0.854708; 1.995354; 0.207908)" Dir="(-1.000000; 0.000000; 0.000000)" Color="g(255; 0; 0) x .6" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-0.868031; 1.995262; 0.000000)" Dir="(-1.000000; 0.000000; 0.000000)" Color="g(255; 0; 0) x .6" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+    </StopSignals>
+    <ReverseSignals>
+      <Flare Pos="(-3.121662; 1.129108; 0.844892)" Dir="(-1.000000; 0.000000; 0.000000)" Color="g(255; 240; 215) x .6" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-3.121662; 1.129108; -0.844892)" Dir="(-1.000000; 0.000000; 0.000000)" Color="g(255; 240; 215) x .6" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+    </ReverseSignals>
+    <Ignition>
+      <Flare Pos="(2.688492; 1.054123; 0.835231)" Dir="(1.000000; 0.000000; 0.000000)" Color="g(255; 170; 70) x .3" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(2.715015; 0.925369; 0.764615)" Dir="(1.000000; 0.000000; 0.000000)" Color="g(255; 170; 70) x .3" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(2.715015; 1.189354; 0.764615)" Dir="(1.000000; 0.000000; 0.000000)" Color="g(255; 170; 70) x .3" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(2.688492; 1.054123; -0.835231)" Dir="(1.000000; 0.000000; 0.000000)" Color="g(255; 170; 70) x .3" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(2.715015; 0.925369; -0.764615)" Dir="(1.000000; 0.000000; 0.000000)" Color="g(255; 170; 70) x .3" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(2.715015; 1.189354; -0.764615)" Dir="(1.000000; 0.000000; 0.000000)" Color="g(255; 170; 70) x .3" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-3.091323; 1.282785; 0.862077)" Dir="(-1.000000; 0.000000; 0.000000)" Color="g(255; 170; 70) x .3" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-3.091323; 1.282785; -0.862077)" Dir="(-1.000000; 0.000000; 0.000000)" Color="g(255; 170; 70) x .3" Size=".17" DirAngle="120" ParentFrame="BoneChassis_cdt" />
+    </Ignition>
+  </ModelAttachments>
+  <HeadLight Pos="(2.639262; 1.189585; 0.816462)" Dir="(1.000000; -0.100000; 0.000000)" AttenStart="-20" AttenEnd="45" Color="g(255; 230; 200) x 2" InnerCone="0" OuterCone="65" ParentFrame="BoneChassis_cdt" />
+  <HeadLight Pos="(2.639262; 0.945800; 0.816462)" Dir="(1.000000; -0.100000; 0.000000)" AttenStart="-20" AttenEnd="45" Color="g(255; 230; 200) x 2" InnerCone="0" OuterCone="65" ParentFrame="BoneChassis_cdt" />
+  <HeadLight Pos="(2.639262; 1.189585; -0.816462)" Dir="(1.000000; -0.100000; 0.000000)" AttenStart="-20" AttenEnd="45" Color="g(255; 230; 200) x 2" InnerCone="0" OuterCone="65" ParentFrame="BoneChassis_cdt" />
+  <HeadLight Pos="(2.639262; 0.945800; -0.816462)" Dir="(1.000000; -0.100000; 0.000000)" AttenStart="-20" AttenEnd="45" Color="g(255; 230; 200) x 2" InnerCone="0" OuterCone="65" ParentFrame="BoneChassis_cdt" />
+</Truck>

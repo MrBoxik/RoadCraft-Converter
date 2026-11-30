@@ -1,0 +1,206 @@
+<Truck>
+  <TruckData BackSteerSpeed=".020" DiffLockType="Installed" EngineIconMesh="env/engine_big" EngineStartDelay="2.3" ExhaustStartTime="1.6" FuelCapacity="420" Responsiveness=".15" SteerSpeed=".016" TruckType="HEAVY" TruckImage="rc_wayfarer_garage">
+    <WinchUpgradeSocket Default="rc_wayfarer_winch" IsUpgradable="true" Type="rc_wayfarer_winches" />
+    <Wheels DefaultRim="wayfarer_rim" DefaultTire="wayfarer_offroad" DefaultWheelType="rc_wayfarer_wheels">
+      <Wheel Location="front" ParentFrame="BoneCabin_cdt" Pos="(4.205811;0.657743;1.200000)" Torque="default" SteeringAngle="32" SteeringCastor="3" />
+      <Wheel Location="front" ParentFrame="BoneCabin_cdt" Pos="(4.205811;0.657667;1.200000)" Torque="default" RightSide="true" SteeringAngle="32" SteeringCastor="3" />
+      <Wheel Location="front" ParentFrame="BoneCabin_cdt" Pos="(2.375854;0.657478;1.200000)" Torque="default" SteeringAngle="22" SteeringCastor="3" />
+      <Wheel Location="front" ParentFrame="BoneCabin_cdt" Pos="(2.375854;0.657402;1.200000)" Torque="default" RightSide="true" SteeringAngle="22" SteeringCastor="3" />
+      <Wheel Location="rear" ParentFrame="BoneChassis_cdt" Pos="(-3.335693;0.653727;1.200000)" Torque="full" ConnectedToHandbrake="true" />
+      <Wheel Location="rear" ParentFrame="BoneChassis_cdt" Pos="(-3.335693;0.653727;1.200000)" Torque="full" RightSide="true" ConnectedToHandbrake="true" />
+      <Wheel Location="rear" ParentFrame="BoneChassis_cdt" Pos="(-4.986694;0.653727;1.200000)" Torque="full" ConnectedToHandbrake="true" />
+      <Wheel Location="rear" ParentFrame="BoneChassis_cdt" Pos="(-4.986694;0.653727;1.200000)" Torque="full" RightSide="true" ConnectedToHandbrake="true" />
+    </Wheels>
+    <CompatibleWheels Scale="0.68342662" Type="rc_wayfarer_wheels" />
+    <SuspensionSocket Default="rc_wayfarer_suspension" Type="rc_wayfarer_suspensions" MaxWheelRadiusWithoutSuspension=".683427" />
+    <GearboxSocket Default="rc_wayfarer_gearbox" Type="rc_wayfarer_gearboxes" />
+    <EngineSocket Default="rc_wayfarer_engine" Type="rc_wayfarer_engines" />
+    <FuelTank DamageCapacity="250" />
+    <SoundsWheels>
+      <WheelWater Sound="surfaces/surf_water_loop" />
+      <WheelSteer Sound="wheels/wheel_steer" />
+      <WheelSpinning Sound="wheels/wheel_spining_loop" />
+      <WheelMud Sound="surfaces/hit/hit_mud_rnd" />
+      <WheelExtrude Sound="" />
+      <WheelDamaged Sound="wheels/wheel_broken_rotate_loop" />
+      <WheelChains Sound="wheels/wheel_tires_chain_loop" />
+      <WaterHit Sound="trucks/common/truck_hit_water_rnd_set/truck_hit_water_rnd" />
+    </SoundsWheels>
+    <SoundsDamage>
+      <Wheels DamageAmount="(0.1;1.0)" Range="15.0" Sound="" VolumeMinMax="(0.2;1.0)" />
+      <Suspension DamageAmount="(0.1;1.0)" Range="15.0" Sound="" VolumeMinMax="(0.2;1.0)" />
+      <Gearbox DamageAmount="(0.1;1.0)" Range="15.0" Sound="" VolumeMinMax="(0.2;1.0)" />
+      <FuelTank DamageAmount="(0.1;1.0)" Range="15.0" Sound="" VolumeMinMax="(0.2;1.0)" />
+      <Engine DamageAmount="(0.1;1.0)" Range="15.0" Sound="" VolumeMinMax="(0.2;1.0)" />
+      <Critical DamageAmount="(0.1;1.0)" Range="15.0" Sound="trucks/common/truck_damage_crit_rnd_set/truck_damage_crit_rnd" VolumeMinMax="(0.5;1.0)" />
+      <Common DamageAmount="(0.01;1.0)" Range="15.0" Sound="trucks/common/truck_damage_small_hard_rnd_set/truck_damage_small_hard_rnd" VolumeMinMax="(0.2;1.0)" />
+    </SoundsDamage>
+    <Sounds EngineHeavyVolume="0.4" MinDist="10" MaxDist="200.0" Origin="(3.4;1.8;0)" DisableReversePitch="true">
+      <HeadLight Sound="trucks/common/truck_headlight_switch" />
+      <AWD Sound="trucks/common/truck_awd_rnd_set/truck_awd_rnd" />
+      <DiffLock Sound="trucks/common/truck_diff_lock_rnd_set/truck_diff_lock_rnd" />
+      <Gear Sound="trucks/common/truck_gear_shift_heavy_rnd_set/truck_gear_shift_heavy_rnd" />
+      <GearFail Sound="trucks/common/truck_gear_wrong/truck_gear_wrong_big_modern" />
+      <ExhaustShot Sound="trucks/common/truck_exhaust_shot_rnd_set/truck_exhaust_shot_rnd" />
+      <BrakePull Sound="trucks/common/truck_brake_pull" />
+      <ChassisStress Sound="trucks/common/truck_stress_small_rnd_set/truck_stress_small_rnd" />
+      <WaterGurgle Sound="trucks/common/truck_exhaust_water_gurgle_loop" />
+      <WaterDropping Sound="" />
+      <EngineStalling Sound="trucks/common/truck_engine_stalling" />
+      <DamagedEngine Sound="trucks/common/truck_engine_damaged" />
+      <Cockpit IsSound2D="true" Sound="trucks/common/truck_cockpit_loop" />
+      <Reverse Sound="trucks/azov_64131/azov_64131_back_beeper" />
+      <EngineTrans Sound="trucks/azov_73210/azov_73210_turbo" />
+      <BrakeRelease Sound="trucks/azov_73210/azov_73210_brake_release" />
+      <BrakesSqueal Sound="trucks/azov_73210/azov_73210_brakes_squeal" />
+      <Handbrake Sound="trucks/azov_73210/azov_73210_handbrake_on" />
+      <HandbrakeOff Sound="trucks/azov_73210/azov_73210_handbrake_off" />
+      <Honk Sound="trucks/azov_73210/azov_73210_honk" />
+      <EngineRev Sound="trucks/azov_73210/azov_73210_rev" />
+      <EngineAccel Sound="trucks/azov_73210/azov_73210_acc" />
+      <EngineStart Sound="trucks/azov_73210/azov_73210_start" />
+      <EngineStop Sound="trucks/azov_73210/azov_73210_stop" />
+      <EngineIdle Sound="trucks/azov_73210/azov_73210_idle" />
+      <EngineIdle_2d Sound="trucks/azov_73210/azov_73210_idle_2d" IsSound2D="true" />
+      <EngineLow Sound="trucks/azov_73210/azov_73210_low" />
+      <EngineLow_2d Sound="trucks/azov_73210/azov_73210_low_2d" IsSound2D="true" />
+      <EngineHigh Sound="trucks/azov_73210/azov_73210_high" />
+      <EngineHigh_2d Sound="trucks/azov_73210/azov_73210_high_2d" IsSound2D="true" />
+      <EngineHeavy Sound="trucks/azov_4220_antarctic/azov_4220_antarctic_heavy" />
+      <EngineHeavy_2d Sound="trucks/azov_4220_antarctic/azov_4220_antarctic_heavy_2d" IsSound2D="true" />
+      <AbruptStop Sound="trucks/common/truck_swing_big_rnd_set/truck_swing_big_rnd" />
+    </Sounds>
+    <Steam Origin="(3.4;1.8;0)" />
+    <Driver Pos="(2.708338;2.143642;0.468352)" SteeringWheelPos="(3.088338;2.563642;0.468352)" ParentFrame="BoneCabin_cdt" />
+    <Camera Center="(-.5;1.8;0)" RadiusMultiplier="1.5">
+      <Cockpit LimitsHor="(-2.8; 2.4)" LimitsVer="(-0.32; 0.2)" ViewDir="(1; -0.05; 0)" ZoomViewDirOffset="(0; -0.05; 0)" ViewPos="(2.586632;2.908160;0.530198)" ZoomViewPosOffset="(0.2; 0; 0)">
+        <Rear HorTransitionEnd="-1.2" HorTransitionStart="-1.1" LimitsVer="(-1.2; 0.2)" RollAngle="-15" ViewDir="(1; -0.05; 0)" ViewPosOffset="(0.2; -0.1; 0.55)" />
+        <Mirror MeshFrame="_hp_cab_interior_mirror_upper_right_draw46" Pos="(3.117841;2.929063;-1.482382)" ClipDir="(-0.903966;0.001205;0.427602)" ReflectionDir="(-0.903966;0.001205;0.427602)" Size="(0.170184;0.407663)" FOVScale="1.3" CurveAngle="10" ClipOffset=".025" />
+        <Mirror MeshFrame="_hp_cab_interior_mirror_lower_right_draw47" Pos="(3.130810;2.629798;-1.468158)" ClipDir="(-0.903153;-0.002336;0.429312)" ReflectionDir="(-0.903153;-0.002336;0.429312)" Size="(0.169169;0.133355)" FOVScale="1.3" CurveAngle="10" ClipOffset=".025" />
+        <Mirror MeshFrame="_hp_cab_interior_mirror_upper_left_draw49" Pos="(3.117838;2.929066;1.482384)" ClipDir="(-0.903798;0.000952;-0.427957)" ReflectionDir="(-0.903798;0.000952;-0.427957)" Size="(0.170184;0.407664)" FOVScale="1.3" CurveAngle="10" ClipOffset=".025" />
+        <Mirror MeshFrame="_hp_cab_interior_mirror_lower_left_draw50" Pos="(3.130810;2.629800;1.468166)" ClipDir="(-0.903181;-0.002367;-0.429252)" ReflectionDir="(-0.903181;-0.002367;-0.429252)" Size="(0.169138;0.133355)" FOVScale="1.3" CurveAngle="10" ClipOffset=".025" />
+      </Cockpit>
+    </Camera>
+    <Damage Capacity="1000" SensationMin="(-0.9; 1; -0.8)" SensationMax="(1; 2.6; 0.8)">
+      <DamageArea Type="Engine" Min="(2;1.2;-1)" Max="(4.8;2.8;1)" ParentFrame="BoneCabin_cdt" />
+      <DamageArea Type="FuelTank" Min="(-2;1;-1)" Max="(1;1.9;1)" ParentFrame="BoneChassis_cdt" />
+    </Damage>
+    <Axles>
+      <Axle Frame="BoneAxleFront1" FrameSteerLeft="BoneSteerFront1L" FrameSteerRight="BoneSteerFront1R" />
+      <Axle Frame="BoneAxleFront2" FrameSteerLeft="BoneSteerFront2L" FrameSteerRight="BoneSteerFront2R" />
+      <Axle Frame="BoneAxleRear1" />
+      <Axle Frame="BoneAxleRear2" />
+    </Axles>
+    <SteeringWheel Frame="BoneSteering" />
+    <AWD IsInstalled="true" IsAlwaysOn="false" />
+    <Dashboard>
+      <Gauge Mesh="trucks/arrows/rc_wayfarer_arrow_temp_3" Org="(3.290063;2.420329;0.267240)" Dir="(-0.921285;0.388870;-0.003899)" Damping=".9" InputType="engineEnabled" InputRange="(0.000000;1.000000)" OutputAngles="(3.879967;-66.120033)" />
+      <Gauge Mesh="trucks/arrows/rc_wayfarer_arrow_temp_1" Org="(3.325918;2.500779;0.266964)" Dir="(-0.921568;0.388203;-0.003187)" Damping=".9" InputType="engineEnabled" InputRange="(0.000000;1.000000)" OutputAngles="(2.656997;-67.343003)" />
+      <Gauge Mesh="trucks/arrows/rc_wayfarer_arrow_fuel_2" Org="(3.360924;2.579363;0.266892)" Dir="(-0.922119;0.386892;-0.003309)" Damping=".9" InputType="fuel" InputRange="(0.000000;1.000000)" OutputAngles="(-0.074163;-110.074163)" />
+      <Gauge Mesh="trucks/arrows/rc_wayfarer_arrow_speed" Org="(3.328490;2.501403;0.399536)" Dir="(-0.955158;0.296077;-0.003442)" Damping=".9" InputType="speed" InputRange="(0.000000;120.000000)" OutputAngles="(0.434664;-239.565336)" />
+      <Gauge Mesh="trucks/arrows/rc_wayfarer_arrow_rpm" Org="(3.328490;2.501403;0.532136)" Dir="(-0.955158;0.296077;-0.003442)" Damping=".9" InputType="rpm" InputRange="(0.000000;1.000000)" OutputAngles="(0.453796;-239.546204)" />
+      <Gauge Mesh="trucks/arrows/rc_wayfarer_arrow_voltage_05" Org="(3.338512;2.532422;0.660307)" Dir="(-0.922513;0.385950;-0.003659)" Damping=".9" InputType="rpm" InputRange="(0.000000;1.000000)" OutputAngles="(0.044634;-94.955366)" />
+      <Gauge Mesh="trucks/arrows/rc_wayfarer_arrow_voltage_04" Org="(3.302751;2.451611;0.659864)" Dir="(-0.922563;0.385827;-0.003901)" Damping=".9" InputType="speed" InputRange="(0.000000;120.000000)" OutputAngles="(1.929757;-83.070243)" />
+      <Gauge Mesh="trucks/arrows/rc_wayfarer_arrow_voltage_03" Org="(3.256739;2.376252;0.764274)" Dir="(-0.905079;0.378017;-0.194769)" Damping=".9" InputType="speed" InputRange="(0.000000;120.000000)" OutputAngles="(-1.237061;-106.237061)" />
+      <Gauge Mesh="trucks/arrows/rc_wayfarer_arrow_voltage_02" Org="(3.261765;2.424742;0.839926)" Dir="(-0.904944;0.377984;-0.195462)" Damping=".9" InputType="rpm" InputRange="(0.000000;1.000000)" OutputAngles="(-3.087993;-138.087993)" />
+      <Gauge Mesh="trucks/arrows/rc_wayfarer_arrow_voltage_01" Org="(3.292449;2.455775;0.761817)" Dir="(-0.905152;0.378098;-0.194270)" Damping=".9" InputType="engineEnabled" InputRange="(0.000000;1.000000)" OutputAngles="(2.308271;-67.691729)" />
+      <Gauge Mesh="trucks/arrows/rc_wayfarer_arrow_oil" Org="(3.297493;2.505500;0.839859)" Dir="(-0.905137;0.377241;-0.195999)" Damping=".9" InputType="rpm" InputRange="(0.000000;1.000000)" OutputAngles="(-1.704951;-184.704951)" />
+      <Gauge Mesh="trucks/arrows/rc_wayfarer_arrow_fuel" Org="(3.331853;2.583435;0.839803)" Dir="(-0.905054;0.377261;-0.196346)" Damping=".9" InputType="fuel" InputRange="(0.000000;1.000000)" OutputAngles="(-3.012919;-153.012919)" />
+      <Gauge Mesh="trucks/arrows/rc_wayfarer_arrow_temp_2" Org="(3.328232;2.536305;0.761050)" Dir="(-0.905152;0.377314;-0.195789)" Damping=".9" InputType="engineEnabled" InputRange="(0.000000;1.000000)" OutputAngles="(-1.500257;-101.500257)" />
+    </Dashboard>
+    <Exhaust Origin="(2.082162;3.682111;1.198516)" Dir="(-.4;1;0)" ParentFrame="BoneCabin_cdt" />
+    <Exhaust Origin="(2.085476;3.689725;-1.197302)" Dir="(-.4;1;0)" ParentFrame="BoneCabin_cdt" />
+    <Intake Origin="(4.7;2.5;0)" Dir="(1;0;0)" Size="1" />
+  </TruckData>
+  <GameData Country="US,RU,CAS,NE,CE,WA,CA" Price="70000" Recallable="true" UnlockByExploration="false" UnlockByRank="1">
+    <UiDesc UiName="Wayfarer OFT96 TS T" UiDesc="RoadCraft cargo-crane truck adapted for SnowRunner." UiIcon30x30="heavyVehicleImg30" UiIcon40x40="heavyVehicleImg" UiIcon328x458="rc_wayfarer_store" />
+    <CustomizationCameras>
+      <CameraPos Name="default" FOV="45" InterestPosition="(-.5;1.8;0)" Position="(16;8;-17)" MaxXRotation="360" MaxYRotation="360" MaxZoom="2" />
+      <CameraPos Name="wheels" FOV="45" InterestPosition="(3.2;.8;0)" Position="(8;3;-6)" MaxXRotation="360" MaxYRotation="360" MaxZoom="2" />
+      <CameraPos Name="rear" FOV="45" InterestPosition="(-4;1.8;0)" Position="(-13;6;-13)" MaxXRotation="360" MaxYRotation="360" MaxZoom="2" />
+      <CameraPos Name="roof" FOV="45" InterestPosition="(0;3;0)" Position="(7;10;-10)" MaxXRotation="360" MaxYRotation="360" MaxZoom="2" />
+      <CameraPos Name="addon_1" MaxXRotation="360" MaxYRotation="360" MaxZoom="2" InterestPosition="(1.2;3;0)" Position="(7;6;-8)" FOV="45" />
+      <CameraPos Name="addon_2" MaxXRotation="360" MaxYRotation="360" MaxZoom="2" InterestPosition="(-2.7;2.5;0)" Position="(-11;7;-11)" FOV="45" />
+    </CustomizationCameras>
+    <AddonSockets DefaultAddon="rc_wayfarer_crane">
+      <Socket Names="WayfarerCrane" Offset="(1.237655;1.965653;0.000000)" ParentFrame="BoneChassis_cdt" />
+    </AddonSockets>
+    <AddonSockets DefaultAddon="rc_wayfarer_bed">
+      <Socket Names="WayfarerBed" Offset="(-2.685314;2.063193;0.000000)" ParentFrame="BoneChassis_cdt" />
+    </AddonSockets>
+    <AddonSockets DefaultAddon="rc_wayfarer_diff_lock">
+      <Socket Names="WayfarerDiffLock" Offset="(0;0;0)" ParentFrame="BoneChassis_cdt" />
+    </AddonSockets>
+    <WinchSocket Pos="(-5.771285;1.403727;1.517000)" ParentFrame="BoneChassis_cdt" />
+    <WinchSocket Pos="(-5.771285;1.403727;-1.517000)" ParentFrame="BoneChassis_cdt" />
+    <WinchSocket Pos="(1.729715;1.661727;-1.451000)" ParentFrame="BoneChassis_cdt" />
+    <WinchSocket Pos="(1.729715;1.661727;1.451000)" ParentFrame="BoneChassis_cdt" />
+    <WinchSocket Pos="(-6.035285;0.987727;0.000000)" ParentFrame="BoneChassis_cdt" />
+    <WinchSocket Pos="(-2.155285;0.980727;0.000000)" ParentFrame="BoneChassis_cdt" />
+    <WinchSocket Pos="(-2.320285;1.652727;1.517000)" ParentFrame="BoneChassis_cdt" />
+    <WinchSocket Pos="(-2.320285;1.652727;-1.517000)" ParentFrame="BoneChassis_cdt" />
+    <WinchSocket Pos="(5.217607;1.710576;-1.367000)" ParentFrame="BoneCabin_cdt" />
+    <WinchSocket Pos="(5.217607;1.710576;1.367000)" ParentFrame="BoneCabin_cdt" />
+    <WinchSocket Pos="(5.569607;1.154576;0.000000)" ParentFrame="BoneCabin_cdt" />
+    <AddonSockets>
+      <Socket Names="Trailer, LogTrailer" Offset="(-6.035285;0.987727;0.000000)" ParentFrame="BoneChassis_cdt" />
+    </AddonSockets>
+    <CraneSocket Pos="(-6.035285;0.987727;0.000000)" ParentFrame="BoneChassis_cdt" />
+  </GameData>
+  <PhysicsModel Mesh="trucks/rc_wayfarer_body">
+    <NetSync Legacy="false" />
+    <Body ModelFrame="BoneChassis_cdt" Mass="11000" ImpactType="Truck" NetSync="pv" CenterOfMassOffset="(-2.5;.3;0)">
+      <Body ModelFrame="BoneCabin_cdt" Mass="6000" ImpactType="Truck" NetSync="pv" CenterOfMassOffset="(-.3;-.2;0)">
+        <Constraint Type="Fixed" />
+      </Body>
+    </Body>
+  </PhysicsModel>
+  <ModelAttachments>
+    <HeadLight>
+      <Flare Pos="(5.104677;1.497723;-1.057415)" Dir="(1.000000;0.000000;0.000000)" Color="g(255;235;210) x .6" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(5.104677;1.497723;1.057415)" Dir="(1.000000;0.000000;0.000000)" Color="g(255;235;210) x .6" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+    </HeadLight>
+    <ReverseSignals>
+      <Flare Pos="(-5.966862;1.344446;1.047323)" Dir="(-1.000000;0.000000;0.000000)" Color="g(255;240;220) x .5" Size=".13" DirAngle="130" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-5.966862;1.344446;-1.047323)" Dir="(-1.000000;0.000000;0.000000)" Color="g(255;240;220) x .5" Size=".13" DirAngle="130" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-5.805231;1.292523;0.223385)" Dir="(-1.000000;0.000000;0.000000)" Color="g(255;240;220) x .5" Size=".13" DirAngle="130" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-5.805231;1.292523;-0.223385)" Dir="(-1.000000;0.000000;0.000000)" Color="g(255;240;220) x .5" Size=".13" DirAngle="130" ParentFrame="BoneChassis_cdt" />
+    </ReverseSignals>
+    <StopSignals>
+      <Flare Pos="(-5.966852;1.344450;1.198708)" Dir="(-1.000000;0.000000;0.000000)" Color="g(255;0;0) x .5" Size=".13" DirAngle="130" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-5.966852;1.344450;-1.198554)" Dir="(-1.000000;0.000000;0.000000)" Color="g(255;0;0) x .5" Size=".13" DirAngle="130" ParentFrame="BoneChassis_cdt" />
+    </StopSignals>
+    <Ignition>
+      <Flare Pos="(-5.970022;1.344450;1.352554)" Dir="(-1.000000;0.000000;0.000000)" Color="g(255;30;5) x .25" Size=".13" DirAngle="130" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-5.970022;1.344450;-1.352400)" Dir="(-1.000000;0.000000;0.000000)" Color="g(255;30;5) x .25" Size=".13" DirAngle="130" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-5.929283;1.344450;1.252985)" Dir="(-1.000000;0.000000;0.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(-5.929283;1.344450;-1.252985)" Dir="(-1.000000;0.000000;0.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneChassis_cdt" />
+      <Flare Pos="(4.002031;1.992569;-1.121231)" Dir="(0.000000;0.000000;-1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(4.002031;1.992569;1.121231)" Dir="(0.000000;0.000000;1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(4.003723;2.099692;-1.121200)" Dir="(0.000000;0.000000;-1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(4.003723;2.099692;1.121200)" Dir="(0.000000;0.000000;1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(4.007046;2.314492;-1.121200)" Dir="(0.000000;0.000000;-1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(4.007046;2.314492;1.121200)" Dir="(0.000000;0.000000;1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(4.008677;2.421215;-1.121200)" Dir="(0.000000;0.000000;-1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(4.008708;2.421215;1.121200)" Dir="(0.000000;0.000000;1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(4.005385;2.206662;-1.121200)" Dir="(0.000000;0.000000;-1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(4.005385;2.206662;1.121200)" Dir="(0.000000;0.000000;1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(3.783231;2.211338;-1.159662)" Dir="(0.000000;0.000000;-1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(3.783231;2.211338;1.159662)" Dir="(0.000000;0.000000;1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(3.834554;2.361892;-0.964215)" Dir="(0.000000;0.000000;-1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(3.834554;2.071215;-0.964185)" Dir="(0.000000;0.000000;-1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(3.641262;2.072015;-1.027846)" Dir="(0.000000;0.000000;-1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(3.641323;2.362892;-1.028277)" Dir="(0.000000;0.000000;-1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(3.783015;2.361892;-1.140000)" Dir="(0.000000;0.000000;-1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(3.783015;2.361892;1.140000)" Dir="(0.000000;0.000000;1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(3.783015;2.069908;-1.140000)" Dir="(0.000000;0.000000;-1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(3.783015;2.069908;1.140000)" Dir="(0.000000;0.000000;1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(3.739262;2.357754;-1.015138)" Dir="(0.000000;0.000000;-1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(3.739262;2.357754;1.013292)" Dir="(0.000000;0.000000;1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(3.739262;2.062985;-1.015600)" Dir="(0.000000;0.000000;-1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+      <Flare Pos="(3.739262;2.062985;1.013046)" Dir="(0.000000;0.000000;1.000000)" Color="g(255;85;3) x .3" Size=".13" DirAngle="130" ParentFrame="BoneCabin_cdt" />
+    </Ignition>
+  </ModelAttachments>
+  <HeadLight Pos="(5.104677;1.497723;-1.057415)" Dir="(1;-.12;0)" AttenStart="-20" AttenEnd="65" Color="g(255;235;210) x 1" InnerCone="0" OuterCone="65" ParentFrame="BoneCabin_cdt" />
+  <HeadLight Pos="(5.104677;1.497723;1.057415)" Dir="(1;-.12;0)" AttenStart="-20" AttenEnd="65" Color="g(255;235;210) x 1" InnerCone="0" OuterCone="65" ParentFrame="BoneCabin_cdt" />
+</Truck>

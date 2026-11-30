@@ -1,0 +1,14 @@
+<WinchVariants>
+  <Winch Name="rc_wayfarer_winch" Length="24" StrengthMult="1.5" IsEngineIgnitionRequired="true">
+    <GameData Price="9400" UnlockByExploration="false" UnlockByRank="1">
+      <WinchParams />
+      <UiDesc UiDesc="24 metre cable; requires the engine to run." UiIcon30x30="" UiIcon40x40="" UiName="Wayfarer standard winch" />
+    </GameData>
+  </Winch>
+  <Winch Name="rc_wayfarer_winch_extended" Length="26" StrengthMult="1.8" IsEngineIgnitionRequired="false">
+    <GameData Price="12000" UnlockByExploration="false" UnlockByRank="1">
+      <WinchParams />
+      <UiDesc UiDesc="26 metre cable; works with the engine off." UiIcon30x30="" UiIcon40x40="" UiName="Wayfarer extended autonomous winch" />
+    </GameData>
+  </Winch>
+</WinchVariants>

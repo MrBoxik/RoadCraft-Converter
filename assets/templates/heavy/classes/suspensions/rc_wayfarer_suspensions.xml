@@ -1,0 +1,16 @@
+<SuspensionSetVariants>
+  <SuspensionSet Name="rc_wayfarer_suspension" DamageCapacity="300" CriticalDamageThreshold="0.7" BrokenWheelDamageMultiplier="2" UiName="Wayfarer off-road">
+    <Suspension WheelType="front" Height="0.040" Strength=".065" Damping=".30" SuspensionMin="-.30" BrokenSuspensionMax=".1" SuspensionMax=".14" />
+    <Suspension WheelType="rear" Height="0.060" Strength=".075" Damping=".35" SuspensionMin="-.30" BrokenSuspensionMax=".1" SuspensionMax=".14" />
+    <GameData Price="0" UnlockByExploration="false" UnlockByRank="1">
+      <UiDesc UiName="Wayfarer off-road suspension" UiDesc="Heavy cargo suspension with controlled compression and droop." />
+    </GameData>
+  </SuspensionSet>
+  <SuspensionSet Name="rc_wayfarer_suspension_raised" DamageCapacity="300" CriticalDamageThreshold="0.7" BrokenWheelDamageMultiplier="2" UiName="Wayfarer off-road">
+    <Suspension WheelType="front" Height="0.100" Strength=".080" Damping=".34" SuspensionMin="-.30" BrokenSuspensionMax=".1" SuspensionMax=".14" />
+    <Suspension WheelType="rear" Height="0.120" Strength=".095" Damping=".38" SuspensionMin="-.30" BrokenSuspensionMax=".1" SuspensionMax=".14" />
+    <GameData Price="2800" UnlockByExploration="false" UnlockByRank="1">
+      <UiDesc UiName="Wayfarer raised suspension" UiDesc="Heavy cargo suspension with controlled compression and droop." />
+    </GameData>
+  </SuspensionSet>
+</SuspensionSetVariants>

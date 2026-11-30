@@ -1,0 +1,14 @@
+<WinchVariants>
+  <Winch Name="rc_minuteman_winch" Length="22" StrengthMult="0.9" IsEngineIgnitionRequired="true">
+    <GameData Price="9400" UnlockByExploration="false" UnlockByRank="1">
+      <WinchParams />
+      <UiDesc UiDesc="22 metre cable; requires the engine to run." UiIcon30x30="" UiIcon40x40="" UiName="Minuteman standard winch" />
+    </GameData>
+  </Winch>
+  <Winch Name="rc_minuteman_winch_extended" Length="26" StrengthMult="1.2" IsEngineIgnitionRequired="false">
+    <GameData Price="12000" UnlockByExploration="false" UnlockByRank="1">
+      <WinchParams />
+      <UiDesc UiDesc="26 metre cable; works with the engine off." UiIcon30x30="" UiIcon40x40="" UiName="Minuteman extended autonomous winch" />
+    </GameData>
+  </Winch>
+</WinchVariants>

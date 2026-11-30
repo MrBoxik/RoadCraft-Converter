@@ -1,0 +1,35 @@
+<TruckWheels DamageCapacity="150" Radius="1" Width=".716492">
+  <TruckTires>
+    <TruckTire Mesh="wheels/rc_minuteman_tire" Name="minuteman_mud" Mass="125">
+      <WheelTracks TextureAlpha="tracks/offroad_alpha__s_d.tga" TextureHeight="tracks/offroad_height__s_d.tga" />
+      <WheelSoftness SoftForceScale=".2" RadiusOffset=".045" />
+      <WheelFriction BodyFriction="1.4" BodyFrictionAsphalt="1.0" SubstanceFriction="1.7" IsIgnoreIce="false" UiName="UI_TIRE_TYPE_MUDTIRES_NAME" />
+      <GameData Price="0" UnlockByExploration="false" UnlockByRank="1">
+        <UiDesc UiName="Rescue off-road tyres" UiDesc="RoadCraft Rescue tyres adapted for SnowRunner." />
+      </GameData>
+    </TruckTire>
+    <TruckTire Mesh="wheels/rc_minuteman_tire" Name="minuteman_allterrain" Mass="125">
+      <WheelTracks TextureAlpha="tracks/offroad_alpha__s_d.tga" TextureHeight="tracks/offroad_height__s_d.tga" />
+      <WheelSoftness SoftForceScale=".2" RadiusOffset=".045" />
+      <WheelFriction BodyFriction="1.5" BodyFrictionAsphalt="1.1" SubstanceFriction="1.2" IsIgnoreIce="false" UiName="UI_TIRE_TYPE_ALLTERRAIN_NAME" />
+      <GameData Price="1600" UnlockByExploration="false" UnlockByRank="1">
+        <UiDesc UiName="Rescue all-terrain tyres" UiDesc="RoadCraft Rescue tyres adapted for SnowRunner." />
+      </GameData>
+    </TruckTire>
+    <TruckTire Mesh="wheels/rc_minuteman_tire_chains" Name="minuteman_chained" Mass="135">
+      <WheelTracks TextureAlpha="tracks/offroad_alpha__s_d.tga" TextureHeight="tracks/offroad_height__s_d.tga" />
+      <WheelSoftness SoftForceScale=".2" RadiusOffset=".045" />
+      <WheelFriction BodyFriction="1.4" BodyFrictionAsphalt="1.0" SubstanceFriction="1.2" IsIgnoreIce="true" UiName="UI_TIRE_TYPE_CHAINS_NAME" />
+      <GameData Price="2400" UnlockByExploration="false" UnlockByRank="1">
+        <UiDesc UiName="Rescue chained tyres" UiDesc="Visible chains for winter roads." />
+      </GameData>
+    </TruckTire>
+  </TruckTires>
+  <TruckRims>
+    <TruckRim Mesh="wheels/rc_minuteman_rim" Name="minuteman_rim">
+      <GameData Price="0" UnlockByExploration="false" UnlockByRank="1">
+        <UiDesc UiName="Minuteman steel rims" UiDesc="Minuteman steel rims" />
+      </GameData>
+    </TruckRim>
+  </TruckRims>
+</TruckWheels>

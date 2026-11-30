@@ -1,0 +1,22 @@
+<EngineVariants>
+  <Engine CriticalDamageThreshold="0.6" DamageCapacity="220" DamagedConsumptionModifier="1.2" EngineResponsiveness="0.10" FuelConsumption="2.6" Name="rc_minuteman_engine" Torque="50000" DamagedMinTorqueMultiplier="1.0" DamagedMaxTorqueMultiplier="0.6" MaxDeltaAngVel="0.01" BrakesDelay="0.5">
+    <GameData Price="1500" UnlockByExploration="false" UnlockByRank="1">
+      <UiDesc UiDesc="Rescue powertrain; higher output increases fuel use." UiIcon30x30="" UiIcon40x40="" UiName="Minuteman engine" />
+    </GameData>
+  </Engine>
+  <Engine CriticalDamageThreshold="0.6" DamageCapacity="220" DamagedConsumptionModifier="1.2" EngineResponsiveness="0.10" FuelConsumption="2.9" Name="rc_minuteman_engine_touring" Torque="60000" DamagedMinTorqueMultiplier="1.0" DamagedMaxTorqueMultiplier="0.6" MaxDeltaAngVel="0.01" BrakesDelay="0.5">
+    <GameData Price="6500" UnlockByExploration="false" UnlockByRank="1">
+      <UiDesc UiDesc="Rescue powertrain; higher output increases fuel use." UiIcon30x30="" UiIcon40x40="" UiName="Minuteman Touring engine" />
+    </GameData>
+  </Engine>
+  <Engine CriticalDamageThreshold="0.6" DamageCapacity="220" DamagedConsumptionModifier="1.2" EngineResponsiveness="0.10" FuelConsumption="3.2" Name="rc_minuteman_engine_expedition" Torque="70000" DamagedMinTorqueMultiplier="1.0" DamagedMaxTorqueMultiplier="0.6" MaxDeltaAngVel="0.01" BrakesDelay="0.5">
+    <GameData Price="9200" UnlockByExploration="false" UnlockByRank="1">
+      <UiDesc UiDesc="Rescue powertrain; higher output increases fuel use." UiIcon30x30="" UiIcon40x40="" UiName="Minuteman Expedition engine" />
+    </GameData>
+  </Engine>
+  <Engine CriticalDamageThreshold="0.6" DamageCapacity="220" DamagedConsumptionModifier="1.2" EngineResponsiveness="0.12" FuelConsumption="3.8" Name="rc_minuteman_engine_high_output" Torque="85000" DamagedMinTorqueMultiplier="1.0" DamagedMaxTorqueMultiplier="0.6" MaxDeltaAngVel="0.01" BrakesDelay="0.5">
+    <GameData Price="12500" UnlockByExploration="false" UnlockByRank="1">
+      <UiDesc UiDesc="Rescue powertrain; higher output increases fuel use." UiIcon30x30="" UiIcon40x40="" UiName="Minuteman high-output engine" />
+    </GameData>
+  </Engine>
+</EngineVariants>

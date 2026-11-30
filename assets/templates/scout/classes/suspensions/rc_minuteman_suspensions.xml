@@ -1,0 +1,16 @@
+<SuspensionSetVariants>
+  <SuspensionSet Name="rc_minuteman_suspension" DamageCapacity="180" CriticalDamageThreshold="0.7" BrokenWheelDamageMultiplier="2" UiName="Minuteman off-road">
+    <Suspension WheelType="front" Height=".18" Strength=".012" Damping=".20" SuspensionMin="-.30" BrokenSuspensionMax="0.25" />
+    <Suspension WheelType="rear" Height=".34" Strength=".016" Damping=".22" SuspensionMin="-.35" BrokenSuspensionMax="0.25" />
+    <GameData Price="0" UnlockByExploration="false" UnlockByRank="1">
+      <UiDesc UiName="Minuteman off-road suspension" UiDesc="Long-travel Rescue suspension." />
+    </GameData>
+  </SuspensionSet>
+  <SuspensionSet Name="rc_minuteman_suspension_raised" DamageCapacity="180" CriticalDamageThreshold="0.7" BrokenWheelDamageMultiplier="2" UiName="Minuteman off-road">
+    <Suspension WheelType="front" Height=".25" Strength=".012" Damping=".20" SuspensionMin="-.30" BrokenSuspensionMax="0.25" />
+    <Suspension WheelType="rear" Height=".40" Strength=".016" Damping=".22" SuspensionMin="-.35" BrokenSuspensionMax="0.25" />
+    <GameData Price="2800" UnlockByExploration="false" UnlockByRank="1">
+      <UiDesc UiName="Minuteman raised suspension" UiDesc="Long-travel Rescue suspension." />
+    </GameData>
+  </SuspensionSet>
+</SuspensionSetVariants>
