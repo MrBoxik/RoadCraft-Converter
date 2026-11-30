@@ -1,6 +1,6 @@
 # RoadCraft Converter (WIP)
 
-A Windows application for converting vehicles from local game installations into SnowRunner mod files. The current preview is **0.3.13**. Conversions are experimental and can require in-game tuning.
+A Windows application for converting vehicles from local game installations into SnowRunner mod files. The current preview is **0.3.14**. Conversions are experimental and can require in-game tuning.
 
 The public checkout includes the app, shared conversion adapters, editable export scripts, XML templates, and regression tests. It can scan RoadCraft installations and export experimental PC packages from Expeditions. Full RoadCraft conversion requires the separately maintained local mesh reader. Both workflows use your own game installations.
 
@@ -125,7 +125,7 @@ Mesh-reader tests are skipped in the public checkout. For a Windows portable bui
 
 ```powershell
 .venv\Scripts\python.exe -m pip install -r requirements-build.txt
-.venv\Scripts\python.exe build_app.py
+.venv\Scripts\python.exe build_app.py --public
 .venv\Scripts\python.exe tools/package_release.py
 ```
 

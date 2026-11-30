@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--distpath', type=Path, default=ROOT / 'release')
 parser.add_argument('--blender', type=Path, help='Optional Blender distribution folder containing blender.exe')
+parser.add_argument('--public', action='store_true', help='Exclude the separately maintained local mesh reader')
 options = parser.parse_args()
 dist = options.distpath.resolve()
 blender = options.blender.resolve() if options.blender else None
@@ -26,6 +27,8 @@ args = [sys.executable, '-m', 'PyInstaller', '--noconfirm', '--clean', '--onedir
 for asset in [*sorted(assets.glob('*.py')), assets / 'app_icon.ico', assets / 'templates']:
     destination = f'assets/{asset.name}' if asset.is_dir() else 'assets'
     args.extend(['--add-data', f'{asset}{os.pathsep}{destination}'])
+if options.public:
+    args.extend(['--exclude-module', 'rc_converter.geometry'])
 args.append(str(ROOT / 'launch.py'))
 subprocess.run(args, check=True, cwd=ROOT)
 
