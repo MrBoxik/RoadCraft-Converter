@@ -241,6 +241,20 @@ class PackageTests(unittest.TestCase):
    mod=Path(t)/'source';self.fixture(mod);result={'status':'BUILD_READY_RUNTIME_UNVERIFIED','modId':'test','mod':str(mod)}
    with patch('rc_converter.pipeline.game_running',return_value=False):target=install_result(result,Path(t)/'mods')
    self.assertEqual(digest(target/'classes/trucks/test.xml'),digest(mod/'classes/trucks/test.xml'))
+ def test_local_install_requires_dds_in_addition_to_pc_package_textures(self):
+  with tempfile.TemporaryDirectory() as t:
+   mod=Path(t)/'source';self.fixture(mod);dest=Path(t)/'mods'
+   texture=mod/'textures/auto/body.tga';texture.parent.mkdir(parents=True);texture.write_bytes(b'source texture')
+   result={'status':'BUILD_READY_RUNTIME_UNVERIFIED','modId':'test','mod':str(mod)}
+   with patch('rc_converter.pipeline.game_running',return_value=False):
+    with self.assertRaisesRegex(ValueError,'requires DDS'):install_result(result,dest)
+    self.assertFalse(dest.exists())
+    cache=mod/'prebuild/textures/dds/auto_body.dds';cache.parent.mkdir(parents=True);cache.write_bytes(b'broken')
+    with self.assertRaisesRegex(ValueError,'Invalid local DDS'):install_result(result,dest)
+    self.assertFalse(dest.exists())
+    cache.write_bytes(b'DDS '+bytes(124))
+    target=install_result(result,dest)
+    self.assertEqual((target/'prebuild/textures/dds/auto_body.dds').read_bytes(),cache.read_bytes())
  def test_upgrade_recognized_legacy_install_keeps_owned_backup(self):
   with tempfile.TemporaryDirectory() as folder:
    root=Path(folder);mod=root/'source';self.fixture(mod);mods=root/'Mods'

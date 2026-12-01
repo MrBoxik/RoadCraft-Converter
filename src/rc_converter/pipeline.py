@@ -267,6 +267,18 @@ def install_result(result,destination,replace_test=False):
  from .archive import safe_name
  if safe_name(result['modId'])!=result['modId']:raise ValueError('Invalid mod identifier')
  source=Path(result['mod']);base=Path(destination).resolve();target=base/result['modId']
+ # PC packages contain PCT textures, but the local editor also reads DDS caches.
+ # Copying a package back into Media/Mods without these can trigger an in-game
+ # texture rebuild, outside our isolated native-converter workspace.
+ for texture in (source/'textures').rglob('*.tga'):
+  flat=texture.relative_to(source/'textures').with_suffix('').as_posix().replace('/','_')
+  cache=source/'prebuild/textures/dds'/(flat+'.dds')
+  if not cache.is_file():
+   raise ValueError('Local testing requires DDS texture caches. Rebuild this conversion before installing: '+flat)
+  with cache.open('rb') as stream:
+   header=stream.read(128)
+  if len(header)!=128 or header[:4]!=b'DDS ':
+   raise ValueError('Invalid local DDS texture cache. Rebuild this conversion: '+flat)
  if not target.resolve().is_relative_to(base):raise ValueError('Install target escapes the selected Mods folder')
  marker='.roadcraft-converter-job.json'
  owner={'job':str(Path(result['job']).resolve()),'modId':result['modId']} if result.get('job') else None

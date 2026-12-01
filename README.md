@@ -1,6 +1,6 @@
 # RoadCraft Converter (WIP)
 
-A Windows application for converting vehicles from local game installations into SnowRunner mod files. The current preview is **0.3.14**. Conversions are experimental and can require in-game tuning.
+A Windows application for converting vehicles from local game installations into SnowRunner mod files. The current preview is **0.3.15**. Conversions are experimental and can require in-game tuning.
 
 The public checkout includes the app, shared conversion adapters, editable export scripts, XML templates, and regression tests. It can scan RoadCraft installations and export experimental PC packages from Expeditions. Full RoadCraft conversion requires the separately maintained local mesh reader. Both workflows use your own game installations.
 
@@ -91,6 +91,8 @@ The 0.3.5 UV packing recovery uses baked texel density to decide whether to resc
 ## Use
 
 Version 0.3.14 corrects suspension-collection classification so compatible RoadCraft trucks use their original wheel geometry through registered SnowRunner wheel and suspension upgrades. Preview-only wheel correctness is insufficient: fixed per-slot layouts that are still replaced by the live truck spawner are excluded from native builds and collection batches. Editable source export remains available for them. Existing packages require repair or rebuilding; changing the converter does not update installed mods.
+
+Version 0.3.15 checks DDS texture caches before installing a local test mod. PC packages use PCT caches, but copying those packages into the local editor without DDS caches can leave a vehicle absent from the spawn list and trigger a native texture rebuild. Normal native builds produce both cache formats. An incomplete local install is rejected before any files are copied; rebuild the conversion to restore its DDS caches.
 
 The MIT licence covers this project's original code. Source game assets, converted meshes, textures, game tools and bundled dependencies retain their respective ownership and licences.
 
